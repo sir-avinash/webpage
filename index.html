@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avinash Siravuru</title>
+<meta name="description" content="Personal page of Avinash Siravuru.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="name" href="#top">Avinash Siravuru</a>
+    <nav>
+      <a href="#news">News</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="intro" id="top">
+    <img src="assets/photo.jpg" alt="Avinash Siravuru" onerror="this.style.visibility='hidden'">
+    <div>
+      <!-- TODO: migrate bio from old site -->
+      <p>Short bio goes here.</p>
+      <p class="links">
+        <a href="mailto:avinash.siravuru@gmail.com">Email</a>
+        <a href="#">CV</a>
+        <a href="#">Google Scholar</a>
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+      </p>
+    </div>
+  </section>
+
+  <h2 id="news">News</h2>
+  <ul class="plain">
+    <li><span class="date">TBD</span><span>News item.</span></li>
+  </ul>
+
+  <h2 id="research">Research</h2>
+  <div class="pub">
+    <div>Paper title</div>
+    <div class="meta">Authors. Venue, Year. <a href="#">pdf</a></div>
+  </div>
+
+  <h2 id="experience">Experience</h2>
+  <ul class="plain">
+    <li><span class="date">Years</span><span>Role, Organization</span></li>
+  </ul>
+
+  <h2 id="teaching">Teaching</h2>
+  <ul class="plain">
+    <li><span class="date">Term</span><span>Course</span></li>
+  </ul>
+
+  <h2 id="contact">Contact</h2>
+  <p><a href="mailto:avinash.siravuru@gmail.com">avinash.siravuru@gmail.com</a></p>
+
+  <footer>&copy; <span id="y"></span> Avinash Siravuru</footer>
+</div>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
