@@ -12,49 +12,76 @@
   <header>
     <a class="name" href="#top">Avinash Siravuru</a>
     <nav>
-      <a href="#news">News</a>
       <a href="#research">Research</a>
-      <a href="#experience">Experience</a>
-      <a href="#teaching">Teaching</a>
+      <a href="#masters">Masters</a>
+      <a href="#undergrad">Undergrad</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <section class="intro" id="top">
-    <img src="assets/photo.jpg" alt="Avinash Siravuru" onerror="this.style.visibility='hidden'">
+    <img src="assets/photo.png" alt="Avinash Siravuru">
     <div>
-      <!-- TODO: migrate bio from old site -->
-      <p>Short bio goes here.</p>
+      <p>I am a PhD student in Mechanical Engineering at the Hybrid Robotics Lab, Carnegie Mellon University, advised by Koushil Sreenath.</p>
+      <p>Earlier, I was a Masters student in Computer Science at the Robotics Research Lab, IIIT-Hyderabad, advised by K. Madhava Krishna and Suril V. Shah.</p>
       <p class="links">
         <a href="mailto:avinash.siravuru@gmail.com">Email</a>
-        <a href="#">CV</a>
-        <a href="#">Google Scholar</a>
-        <a href="#">GitHub</a>
-        <a href="#">LinkedIn</a>
+        <a href="https://github.com/sir-avinash">GitHub</a>
+        <a href="https://www.quora.com/Avinash-Siravuru">Quora</a>
       </p>
     </div>
   </section>
 
-  <h2 id="news">News</h2>
+  <h2>Interests</h2>
   <ul class="plain">
-    <li><span class="date">TBD</span><span>News item.</span></li>
+    <li>Dynamic locomotion mechanics</li>
+    <li>Optimization for robotics and control</li>
+    <li>Deep perception and learning</li>
   </ul>
 
   <h2 id="research">Research</h2>
   <div class="pub">
-    <div>Paper title</div>
-    <div class="meta">Authors. Venue, Year. <a href="#">pdf</a></div>
+    <div>Development and Control of Modular Robots for Rough Terrain Traversal</div>
+    <div class="meta">Master's thesis, IIIT-Hyderabad. <a href="assets/thesis.pdf">pdf</a></div>
+  </div>
+  <div class="videos">
+    <iframe src="https://www.youtube-nocookie.com/embed/ijJAPapU7qI" loading="lazy" title="Research video 1" allowfullscreen></iframe>
+    <iframe src="https://www.youtube-nocookie.com/embed/HC3TcJjXf3Q" loading="lazy" title="Research video 2" allowfullscreen></iframe>
+    <iframe src="https://www.youtube-nocookie.com/embed/q2lEHH8CNz4" loading="lazy" title="Research video 3" allowfullscreen></iframe>
   </div>
 
-  <h2 id="experience">Experience</h2>
-  <ul class="plain">
-    <li><span class="date">Years</span><span>Role, Organization</span></li>
-  </ul>
+  <h2 id="masters">Masters projects</h2>
+  <div class="proj">
+    <h3>Optimal torque control for a compliant modular robot</h3>
+    <p>Wheel torque control to reduce slip while climbing step-like obstacles. An optimization minimizes traction-to-normal force ratios across all wheels, fused with a velocity controller. Experiments on tiled, carpeted, taped and wet floors showed a considerable reduction in wheel slip.</p>
+  </div>
+  <div class="proj">
+    <h3>A compliant modular robot for uneven terrain</h3>
+    <p>A passive 3-module robot with compliant joints to avoid tip-over. Joint stiffness comes from an optimization over a quasi-static model. It climbed a 17 cm step, and the 5-module variant climbed 36 cm. The springs also redistribute normal forces, which reduces slip.</p>
+    <div class="figs">
+      <img src="assets/masters-robot-3module.jpg" alt="3-module compliant robot" loading="lazy">
+      <img src="assets/masters-robot-5module.jpg" alt="5-module compliant robot" loading="lazy">
+    </div>
+  </div>
+  <div class="proj">
+    <h3>A semi-active modular robot for big steps</h3>
+    <p>Alternate link joints are actuated, using wheel traction to climb. Link actuators fire only past a threshold angle that signals tip-over, driven by a model-based controller. The 5-module robot climbs steps up to twice its module length.</p>
+    <div class="figs"><img src="assets/masters-stiffness.png" alt="Active and passive link joints diagram" loading="lazy"></div>
+  </div>
 
-  <h2 id="teaching">Teaching</h2>
-  <ul class="plain">
-    <li><span class="date">Term</span><span>Course</span></li>
-  </ul>
+  <h2 id="undergrad">Undergraduate projects</h2>
+  <div class="proj">
+    <h3>Low-cost vision-based over-speeding detector</h3>
+    <p>Built in three phases (2008 to 2010): an ATmega16 speed-gun trigger, a LabVIEW vision system on a high-speed camera and NI CVS-1454, then an embedded Intel Atom system. Placed first in the Shaastra 08 Golden Design Challenge (IIT Madras), second at NI-Yantra 2009, and first at the Intel India Embedded Challenge 2010.</p>
+  </div>
+  <div class="proj">
+    <h3>Digital kite anemometry</h3>
+    <p>A roughly $26 anemometer on an AVR Butterfly datalogger, flown on a kite to profile the convective boundary layer along the Pondicherry coast. Temperature data was spline-interpolated in Mathematica.</p>
+  </div>
+  <div class="proj">
+    <h3>Multipurpose solar thermal unit</h3>
+    <p>A 10 kW organic Rankine cycle plant (R123, screw expander, scroll compressor) fed by 54 m&sup2; of flat plate collectors, with waste heat recovered for hot water. Second place in the IIT Kharagpur and GE Industry Defined Problem competition.</p>
+  </div>
 
   <h2 id="contact">Contact</h2>
   <p><a href="mailto:avinash.siravuru@gmail.com">avinash.siravuru@gmail.com</a></p>
